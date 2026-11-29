@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:35:15.079187+00:00",
+ "updated": "2026-11-29T20:37:27.598400+00:00",
  "players": [
   {
    "name": "Vitezslav Jaros",
@@ -54,15 +54,6 @@
    "news": "Foot injury - 25% chance of playing",
    "chance": 25,
    "since": "2026-11-03T17:00:09.626695Z"
-  },
-  {
-   "name": "Victor Munoz",
-   "short": "Munoz",
-   "pos": "MID",
-   "status": "d",
-   "news": "Knee injury - 75% chance of playing",
-   "chance": 75,
-   "since": "2026-11-26T03:30:05.640103Z"
   }
  ]
 }
