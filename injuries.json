@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:09:49.946874+00:00",
+ "updated": "2026-12-08T18:38:16.183346+00:00",
  "players": [
   {
    "name": "Vitezslav Jaros",
@@ -27,15 +27,6 @@
    "news": "Knee injury - Expected back 12 Dec",
    "chance": 0,
    "since": "2026-07-23T12:01:23.596909Z"
-  },
-  {
-   "name": "Cody Gakpo",
-   "short": "Gakpo",
-   "pos": "MID",
-   "status": "i",
-   "news": "Calf injury - Expected back 12 Dec",
-   "chance": 0,
-   "since": "2026-11-22T16:30:05.520808Z"
   },
   {
    "name": "Ryan Gravenberch",
@@ -81,6 +72,15 @@
    "news": "Illness - 75% chance of playing",
    "chance": 75,
    "since": "2026-12-05T12:30:05.588486Z"
+  },
+  {
+   "name": "Cody Gakpo",
+   "short": "Gakpo",
+   "pos": "MID",
+   "status": "d",
+   "news": "Calf injury - 50% chance of playing",
+   "chance": 50,
+   "since": "2026-11-22T16:30:05.520808Z"
   }
  ]
 }
