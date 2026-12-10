@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:12:16.457088+00:00",
+ "updated": "2026-12-10T22:54:52.768316+00:00",
  "players": [
   {
    "name": "Vitezslav Jaros",
@@ -63,6 +63,15 @@
    "news": "Suspended until 19 Dec",
    "chance": 0,
    "since": "2026-12-05T14:00:06.817305Z"
+  },
+  {
+   "name": "Virgil van Dijk",
+   "short": "Virgil",
+   "pos": "DEF",
+   "status": "d",
+   "news": "Knee injury - 75% chance of playing",
+   "chance": 75,
+   "since": "2026-12-10T07:00:06.082425Z"
   }
  ]
 }
