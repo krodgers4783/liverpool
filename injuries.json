@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:54:52.768316+00:00",
+ "updated": "2026-12-11T15:15:25.045425+00:00",
  "players": [
   {
    "name": "Vitezslav Jaros",
@@ -15,7 +15,7 @@
    "short": "Bradley",
    "pos": "DEF",
    "status": "i",
-   "news": "Knee injury - Expected back 12 Dec",
+   "news": "Knee injury - Unknown return date",
    "chance": 0,
    "since": "2026-07-23T12:01:23.565711Z"
   },
@@ -24,7 +24,7 @@
    "short": "Leoni",
    "pos": "DEF",
    "status": "i",
-   "news": "Knee injury - Expected back 12 Dec",
+   "news": "Knee injury - Unknown return date",
    "chance": 0,
    "since": "2026-07-23T12:01:23.596909Z"
   },
@@ -69,8 +69,8 @@
    "short": "Virgil",
    "pos": "DEF",
    "status": "d",
-   "news": "Knee injury - 75% chance of playing",
-   "chance": 75,
+   "news": "Knee injury - 50% chance of playing",
+   "chance": 50,
    "since": "2026-12-10T07:00:06.082425Z"
   }
  ]
