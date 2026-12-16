@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:00:08.614560+00:00",
+ "updated": "2026-12-16T08:38:51.430264+00:00",
  "players": [
   {
    "name": "Vitezslav Jaros",
@@ -24,7 +24,7 @@
    "short": "Leoni",
    "pos": "DEF",
    "status": "i",
-   "news": "Knee injury - Unknown return date",
+   "news": "Knee injury - Expected back 30 Dec",
    "chance": 0,
    "since": "2026-07-23T12:01:23.596909Z"
   },
@@ -36,6 +36,15 @@
    "news": "Foot injury - Unknown return date",
    "chance": 0,
    "since": "2026-11-03T17:00:09.626695Z"
+  },
+  {
+   "name": "Endo Wataru",
+   "short": "Endo",
+   "pos": "MID",
+   "status": "i",
+   "news": "Muscular injury - Expected back 30 Jan",
+   "chance": 0,
+   "since": "2026-12-15T15:30:05.386794Z"
   },
   {
    "name": "Hugo Ekitik\u00e9",
