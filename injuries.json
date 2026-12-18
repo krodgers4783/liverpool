@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:53:48.504325+00:00",
+ "updated": "2026-12-18T22:04:35.551970+00:00",
  "players": [
   {
    "name": "Vitezslav Jaros",
@@ -60,8 +60,8 @@
    "short": "Virgil",
    "pos": "DEF",
    "status": "d",
-   "news": "Knee injury - 50% chance of playing",
-   "chance": 50,
+   "news": "Knee injury - 25% chance of playing",
+   "chance": 25,
    "since": "2026-12-10T07:00:06.082425Z"
   }
  ]
