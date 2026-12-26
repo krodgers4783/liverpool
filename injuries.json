@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:16:05.839668+00:00",
+ "updated": "2026-12-26T21:56:31.346069+00:00",
  "players": [
   {
    "name": "Vitezslav Jaros",
@@ -47,13 +47,13 @@
    "since": "2026-07-23T12:01:23.643771Z"
   },
   {
-   "name": "Ronald Araujo",
-   "short": "Araujo",
+   "name": "Milos Kerkez",
+   "short": "Kerkez",
    "pos": "DEF",
    "status": "s",
-   "news": "Suspended until 30 Dec",
+   "news": "Suspended until 2 Jan",
    "chance": 0,
-   "since": "2026-12-19T19:30:06.705410Z"
+   "since": "2026-12-26T19:30:06.293423Z"
   },
   {
    "name": "Virgil van Dijk",
@@ -65,13 +65,22 @@
    "since": "2026-12-10T07:00:06.082425Z"
   },
   {
-   "name": "Giovanni Leoni",
-   "short": "Leoni",
-   "pos": "DEF",
+   "name": "Cody Gakpo",
+   "short": "Gakpo",
+   "pos": "MID",
    "status": "d",
-   "news": "Knee injury - 50% chance of playing",
-   "chance": 50,
-   "since": "2026-07-23T12:01:23.596909Z"
+   "news": "Unspecified injury - 75% chance of playing",
+   "chance": 75,
+   "since": "2026-12-26T17:30:06.817852Z"
+  },
+  {
+   "name": "Bradley Barcola",
+   "short": "Barcola",
+   "pos": "MID",
+   "status": "d",
+   "news": "Unspecified injury - 75% chance of playing",
+   "chance": 75,
+   "since": "2026-12-26T17:30:07.157574Z"
   }
  ]
 }
