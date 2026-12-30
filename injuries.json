@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:38:54.031092+00:00",
+ "updated": "2026-12-30T23:31:38.040845+00:00",
  "players": [
   {
    "name": "Vitezslav Jaros",
@@ -47,15 +47,6 @@
    "since": "2026-07-23T12:01:23.643771Z"
   },
   {
-   "name": "Milos Kerkez",
-   "short": "Kerkez",
-   "pos": "DEF",
-   "status": "s",
-   "news": "Suspended until 2 Jan",
-   "chance": 0,
-   "since": "2026-12-26T19:30:06.293423Z"
-  },
-  {
    "name": "Virgil van Dijk",
    "short": "Virgil",
    "pos": "DEF",
@@ -74,13 +65,22 @@
    "since": "2026-12-26T17:30:06.817852Z"
   },
   {
+   "name": "Victor Munoz",
+   "short": "Munoz",
+   "pos": "MID",
+   "status": "d",
+   "news": "Illness - 75% chance of playing",
+   "chance": 75,
+   "since": "2026-12-30T19:30:06.537013Z"
+  },
+  {
    "name": "Bradley Barcola",
    "short": "Barcola",
    "pos": "MID",
    "status": "d",
-   "news": "Unspecified injury - 75% chance of playing",
+   "news": "Leg injury - 75% chance of playing",
    "chance": 75,
-   "since": "2026-12-26T17:30:07.157574Z"
+   "since": "2026-12-30T22:00:07.108686Z"
   }
  ]
 }
