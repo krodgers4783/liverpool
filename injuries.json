@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:02:59.076771+00:00",
+ "updated": "2027-01-01T19:55:59.542836+00:00",
  "players": [
   {
    "name": "Vitezslav Jaros",
@@ -18,15 +18,6 @@
    "news": "Knee injury - Unknown return date",
    "chance": 0,
    "since": "2026-07-23T12:01:23.565711Z"
-  },
-  {
-   "name": "Ryan Gravenberch",
-   "short": "Gravenberch",
-   "pos": "MID",
-   "status": "i",
-   "news": "Foot injury - Unknown return date",
-   "chance": 0,
-   "since": "2026-11-03T17:00:09.626695Z"
   },
   {
    "name": "Endo Wataru",
@@ -51,9 +42,18 @@
    "short": "Virgil",
    "pos": "DEF",
    "status": "d",
-   "news": "Knee injury - 50% chance of playing",
-   "chance": 50,
+   "news": "Knee injury - 25% chance of playing",
+   "chance": 25,
    "since": "2026-12-10T07:00:06.082425Z"
+  },
+  {
+   "name": "Milos Kerkez",
+   "short": "Kerkez",
+   "pos": "DEF",
+   "status": "d",
+   "news": "Illness - 75% chance of playing",
+   "chance": 75,
+   "since": "2027-01-01T16:30:07.225323Z"
   },
   {
    "name": "Cody Gakpo",
@@ -63,6 +63,15 @@
    "news": "Unspecified injury - 75% chance of playing",
    "chance": 75,
    "since": "2026-12-26T17:30:06.817852Z"
+  },
+  {
+   "name": "Ryan Gravenberch",
+   "short": "Gravenberch",
+   "pos": "MID",
+   "status": "d",
+   "news": "Foot injury - 50% chance of playing",
+   "chance": 50,
+   "since": "2026-11-03T17:00:09.626695Z"
   },
   {
    "name": "Victor Munoz",
